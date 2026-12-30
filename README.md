@@ -1,16 +1,34 @@
-## Hi there 👋
+# 👋 Hey, I'm Hacktivate892
 
-<!--
-**guninmodi/guninmodi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+\<p align="center">   \<b>Student Developer | Cybersecurity | Python | AI\</b> \</p>
 
-Here are some ideas to get you started:
+\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge\&logo=lua\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Technologies
+
+- Python
+- Lua
+- PyQt6
+- Git & GitHub
+
+### 🚀 Projects
+
+| Project          | Description                                |
+| :--------------- | :----------------------------------------- |
+| 🔐 **CubeCrypt** | Rubik's Cube-based experimental encryption |
+| 🛡️ **Sentinel** | Python cybersecurity file analyzer         |
+| 🌐 **Obsidian**  | Custom desktop web browser                 |
+
+---
+
+### 🎯 Interests
+
+Cybersecurity · Artificial Intelligence · Software Engineering
+
+---
+
+\<p align="center">
+&#x20; \<i>"Build. Break. Learn. Repeat."\</i>
+\</p>
