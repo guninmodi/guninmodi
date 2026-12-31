@@ -19,7 +19,7 @@ I build projects, experiment with technology, and turn ideas into working softwa
 | Project | Description |
 |:--|:--|
 | 🔐 **CubeCrypt** | Experimental Rubik's Cube-based encryption |
-| 🛡️ **Sentinel** | Python file analysis and cybersecurity |
+| 🛡️ **Aegis** | Python file analysis and cybersecurity |
 | 🌐 **Obsidian** | Custom desktop web browser |
 
 ## // GitHub Activity
@@ -30,9 +30,3 @@ I build projects, experiment with technology, and turn ideas into working softwa
 </p>
 
 ---
-
-<p align="center">
-  <b>CYBERSECURITY · SOFTWARE · AI</b>
-  <br/><br/>
-  <code>Build. Experiment. Improve.</code>
-</p>
