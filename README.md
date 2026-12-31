@@ -21,12 +21,3 @@ I build projects, experiment with technology, and turn ideas into working softwa
 | 🔐 **CubeCrypt** | Experimental Rubik's Cube-based encryption |
 | 🛡️ **Aegis** | Python file analysis and cybersecurity |
 | 🌐 **Obsidian** | Custom desktop web browser |
-
-## // GitHub Activity
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Hacktivate892&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hacktivate892&layout=compact&theme=github_dark&hide_border=true" />
-</p>
-
----
